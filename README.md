@@ -1,4 +1,4 @@
-# Sudharsan  [↗](https://sudharsan.runs-on.dev/)
+# Sudharsan  [↗](https://sudharsan.me/)
 
 Software engineer building backend systems.
 
